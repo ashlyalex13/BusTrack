@@ -1,6 +1,6 @@
 # BusTrack · Manual técnico
 
-**Versión:** 1.0.0 · **Asignatura:** Proyecto Integrador 1 (Univalle) · **Autor:** Kevin Castillo
+**Versión:** 1.0.0 · **Asignatura:** Proyecto Integrador 1 (Univalle) · **Autor:** Kevin Castillo, Juan sebastian Castañeda
 
 Este documento explica cómo está construido BusTrack, por qué se tomaron las decisiones principales y cómo
 instalarlo, configurarlo, probarlo y mantenerlo.
